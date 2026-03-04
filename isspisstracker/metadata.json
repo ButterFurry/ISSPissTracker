@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{"name": "Space Piss Enthusiast"}],
+        "Description": "Tracks the ISS Piss Tank fill percentage",
+        "Id": "org.kde.isspisstracker",
+        "Name": "ISS Piss Tracker",
+        "Version": "1.0",
+        "Icon": "water-liquid-symbolic",
+        "Category": "Information Service"
+    },
+    "PlasmaShell": {
+        "Provides": ["panel", "desktop"]
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
